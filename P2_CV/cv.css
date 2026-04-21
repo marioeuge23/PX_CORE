@@ -1,0 +1,36 @@
+body {
+    background-color: black;
+    font-family: "MonaLisa", sans-serif;
+    color: #e100ff;
+    margin: 40px;
+}
+
+.foto{
+    height: 295px;
+    width: auto;
+}
+
+h1, h2 {
+    font-family: "Arial Black", sans-serif;
+}
+
+section {
+    border-top: 2px solid #00f7ff;
+    margin-bottom: 15px;
+}
+
+h1 {
+    color: #ffffff;
+}
+
+header {
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+footer {
+    text-align: right;
+    color: #e100ff;
+}

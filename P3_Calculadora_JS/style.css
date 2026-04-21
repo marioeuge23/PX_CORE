@@ -1,0 +1,19 @@
+.cabecera{
+    font-family: Arial, sans-serif;
+    color: rgb(216, 18, 186);
+}
+
+.opsUnitarias{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(255,0,0);
+}
+
+.opsBinarias{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(0, 255, 0);
+}
+
+.limpieza{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(0, 0, 255);
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1 class="cabecera">Calculadora de CORE</h1>
+      <label for="pantalla">Número:</label>
+      <input type="text" id="pantalla" value="0" />
+
+    <h2 id="info" class="grande" title="Info sobre el número">
+      Info sobre el número
+    </h2>
+
+    <h2 class="opsUnitarias">Operaciones unitarias</h2>
+      <button id="cuadrado">x<sup>2</sup></button>
+      <button id="abs">abs(x)</button>
+      <button id="factorial">x!</button>
+      <button id="raiz">raiz</button>
+
+    <h2 class="opsBinarias">Operaciones binarias</h2>
+      <button id="suma">+</button>
+      <button id="resta">-</button>
+      <button id="multiplicacion">*</button>
+      <button id="division">/</button>
+      <button id="igual">=</button>
+
+    <h2 class="limpieza">Limpieza</h2>
+      <button id="clearScreen">C</button>
+      <button id="clearAll">AC</button>
+
+    <script src="calc.js"></script>
+  </body>
+</html>
